@@ -49,9 +49,11 @@
     .controls.overlay .btn{pointer-events:auto;background:rgba(111,59,72,0.85)}
     .btn{background:var(--mauve);color:var(--cream);border-radius:6px;padding:8px 12px;border:none;cursor:pointer;min-width:46px}
 
-    /* Dedications */
+    /* Dedications / Poem */
     .dedications{margin-top:24px;display:grid;gap:12px}
     .note{background:var(--peach);padding:14px;border-radius:8px;color:white}
+    .note.poem{background:linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));color:var(--mauve);padding:18px;border-radius:10px;border-left:6px solid rgba(197,110,123,0.25);font-family:var(--font-heading);font-style:italic}
+    .note.poem p{margin:6px 0;line-height:1.5}
 
     /* Responsive tweaks */
     @media (max-width:900px){.container{padding:18px}.cover h1{font-size:24px}}
@@ -84,15 +86,15 @@
           <p><!-- Escribe aquí tu texto --></p>
         </article>
         <article class="card" aria-label="Agradecimiento 2">
-          <h3>Gracias por...</h3>
+          <h3>Gracias una y mil gracias amore de mi vida por ser la única persona que se digna a escucharme, por ser esa persona que no me soltó la mano en momentos donde muchas personas si lo hicieron, por hacer de esta vida una más llevadera y una llena de alegrías y felicidad por montones</h3>
           <p><!-- Escribe aquí tu texto --></p>
         </article>
         <article class="card" aria-label="Agradecimiento 3">
-          <h3>Gracias por...</h3>
+          <h3>Muchas gracias por ser esa persona que tiene las ganas de acompañarme, gracias por ser mi fiel compañera y por ser esa mano que me da calidez, pasión y mucha felicidad en todo momento. Su presciencia es literalmente una vela que ilumina y calienta las noches y las hace las mejores del mundo, de verdad aprecio demasiado cada detalle de su persona..</h3>
           <p><!-- Escribe aquí tu texto --></p>
         </article>
         <article class="card" aria-label="Agradecimiento 4">
-          <h3>Gracias por...</h3>
+          <h3>Muchas gracias por ser esa persona que ha dedicado horas, horas y horas haciendo detalles y teniendo cada gesto tan hermoso hacia a mi. Cada una de las cosas manuales que ha hecho para mi se sienten todas las emociones que ha dejado en ellas, hacen que mi ambiente se sienta más familiar y me siento más en confianza. Te amo demasiado y gracias finalmente por ser la mujer de mi vida. es muy lindo ser su compañero de vida.</h3>
           <p><!-- Escribe aquí tu texto --></p>
         </article>
       </div>
@@ -202,12 +204,24 @@
       </div>
     </section>
 
-    <!-- Section 4: dedicatorias y más -->
-    <section id="dedicatorias" aria-labelledby="dedicatorias-title">
-      <h2 id="dedicatorias-title">Dedicatorias</h2>
+    <!-- Section 4: Poema para mi amore -->
+    <section id="poema" aria-labelledby="poema-title">
+      <h2 id="poema-title">Poema para mi amore</h2>
       <div class="dedications">
-        <div class="note"><!-- Escribe aquí una dedicatoria especial --></div>
-        <div class="note"><!-- Otra dedicatoria --></div>
+        <div class="note poem" aria-label="Poema para mi amore">
+          <p>En la noche, tu amor es una vela,</p>
+          <p>pequeña herida de luz contra la sombra;</p>
+          <p>mantiene el coraje donde todo titubea,</p>
+          <p>y en su temblor nos sale a proteger.</p>
+          <p>Sus manos —mi mano y la tuya— la alimentan,</p>
+          <p>tus ojos son el viento que la enciende otra vez,</p>
+          <p>su brillo dibuja caminos en la piel del silencio,</p>
+          <p>y en su calor se incendian los nombres de los dos.</p>
+          <p>Las sombras huyen al borde de su círculo,</p>
+          <p>el mundo se vuelve mínima geografía del deseo,</p>
+          <p>y la llama, paciente, nos alumbra sin pedir nada,</p>
+          <p>porque su promesa es sencilla: quedarse y no quemar.</p>
+        </div>
       </div>
     </section>
   </div>
