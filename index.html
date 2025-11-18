@@ -3,20 +3,265 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Meses del Año</title>
+  <title>Dedicado a la mejor novia del mundo</title>
+  <!-- Google Fonts: Playfair Display for headings, Poppins for body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* Palette colors from the provided image */
+    :root{
+      --cream: #F9EDE1; /* soft cream */
+      --peach: #FFB6A9; /* peach */
+      --mauve:  #6F3B48; /* deep mauve/dark */
+      --rose:   #C56E7B; /* rose */
+      --pink:   #D98BAE; /* muted pink */
+      --lavender:#DCC4E7; /* lavender */
+      --text: #3a1f29;
+      --card-bg: #ffffff;
+    }
+
+    /* Basic layout - mobile-first */
+    :root{--font-heading: 'Playfair Display', Georgia, 'Times New Roman', serif; --font-body: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}
+    html,body{height:100%;margin:0;font-family:var(--font-body);color:var(--text);background:linear-gradient(180deg,var(--cream),var(--lavender));-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+    .container{max-width:1000px;margin:0 auto;padding:16px}
+    header{display:flex;flex-direction:column;align-items:center;gap:8px;padding:20px 0}
+
+    /* Section: cover */
+    .cover img{max-width:100%;height:auto;border-radius:8px;border:4px solid rgba(111,59,72,0.06);object-fit:cover}
+    .cover h1{margin:12px 0 0;font-size:30px;color:var(--mauve);font-family:var(--font-heading);font-weight:600;text-align:center;letter-spacing:0.6px}
+
+    /* Cards */
+    .cards{display:grid;grid-template-columns:1fr;gap:12px;margin-top:18px}
+    .card{background:var(--card-bg);padding:18px;border-radius:10px;box-shadow:0 6px 18px rgba(111,59,72,0.06);border-left:6px solid var(--peach)}
+    .card h3{margin:0 0 8px;font-size:16px;color:var(--mauve);font-family:var(--font-heading);font-weight:500}
+
+    /* Carousel */
+    .carousel{margin:18px 0;background:transparent;padding:12px;border-radius:10px}
+    .carousel h2{margin:4px 8px;color:var(--rose);font-family:var(--font-heading);font-weight:500}
+    .slides{position:relative;overflow:hidden;border-radius:10px;background:rgba(255,255,255,0.75);display:block}
+    .slides img{display:block;width:100%;height:100%;object-fit:cover}
+    .slides .slide{aspect-ratio:16/9}
+    .slide{display:none}
+    .slide.active{display:block}
+    .controls{display:flex;justify-content:space-between;margin-top:6px}
+    .controls.overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;padding:8px;pointer-events:none}
+    .controls.overlay .btn{pointer-events:auto;background:rgba(111,59,72,0.85)}
+    .btn{background:var(--mauve);color:var(--cream);border-radius:6px;padding:8px 12px;border:none;cursor:pointer;min-width:46px}
+
+    /* Dedications */
+    .dedications{margin-top:24px;display:grid;gap:12px}
+    .note{background:var(--peach);padding:14px;border-radius:8px;color:white}
+
+    /* Responsive tweaks */
+    @media (max-width:900px){.container{padding:18px}.cover h1{font-size:24px}}
+    @media (max-width:600px){
+      .container{padding:12px}
+      .cover h1{font-size:20px}
+      .card{padding:14px}
+      .btn{padding:10px 14px}
+      .cards{gap:10px}
+    }
+    @media (min-width:900px){
+      .cards{grid-template-columns:repeat(2,1fr)}
+    }
+  </style>
 </head>
 <body>
-  <h1>Enero</h1>
-  <h1>Febrero</h1>
-  <h1>Marzo</h1>
-  <h1>Abril</h1>
-  <h1>Mayo</h1>
-  <h1>Junio</h1>
-  <h1>Julio</h1>
-  <h1>Agosto</h1>
-  <h1>Septiembre</h1>
-  <h1>Octubre</h1>
-  <h1>Noviembre</h1>
-  <h1>Diciembre</h1>
+  <div class="container">
+    <header class="cover" aria-label="Portada">
+      <!-- Replace the src with your specific image later -->
+      <img src="assets/images/cover/WhatsApp%20Image%202025-11-18%20at%201.02.11%20AM%20(1).jpeg" alt="Imagen de aniversario (agrega luego)">
+      <h1>Feliz tercer aniversario amore mío</h1>
+    </header>
+
+    <!-- Section 2: tarjetas de agradecimiento -->
+    <section id="agradecimientos" aria-labelledby="agradecimientos-title">
+      <h2 id="agradecimientos-title">Agradecimientos</h2>
+      <div class="cards">
+        <article class="card" aria-label="Agradecimiento 1">
+          <h3>Muchas gracias por se una persona sumamente especial que siempre ha estado para mi, que siempre haber sabido apoyarme y ayudarme a ser una mejor persona, quiero hacer muchos cambios de aquí en adelante para seguir mejorando y ser una persona de la que usted esté orgullosa todo el tiempo.</h3>
+          <p><!-- Escribe aquí tu texto --></p>
+        </article>
+        <article class="card" aria-label="Agradecimiento 2">
+          <h3>Gracias por...</h3>
+          <p><!-- Escribe aquí tu texto --></p>
+        </article>
+        <article class="card" aria-label="Agradecimiento 3">
+          <h3>Gracias por...</h3>
+          <p><!-- Escribe aquí tu texto --></p>
+        </article>
+        <article class="card" aria-label="Agradecimiento 4">
+          <h3>Gracias por...</h3>
+          <p><!-- Escribe aquí tu texto --></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 3: Carousels for 2023, 2024, 2025 -->
+    <section id="fotos" aria-labelledby="fotos-title">
+      <h2 id="fotos-title">Fotos por año</h2>
+
+      <div class="carousel" data-year="2023">
+        <h2>2023</h2>
+        <div class="slides" id="carousel-2023">
+          <div class="slide active"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.34%20AM.jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.34 AM"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.35%20AM%20(1).jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.35 AM (1)"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.35%20AM.jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.35 AM"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.37%20AM%20(1).jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.37 AM (1)"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.37%20AM.jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.37 AM"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.38%20AM.jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.38 AM"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.40%20AM.jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.40 AM"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.41%20AM%20(1).jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.41 AM (1)"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.41%20AM.jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.41 AM"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.43%20AM%20(1).jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.43 AM (1)"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.43%20AM.jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.43 AM"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.44%20AM.jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.44 AM"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.45%20AM.jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.45 AM"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.46%20AM.jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.46 AM"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.47%20AM.jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.47 AM"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.48%20AM.jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.48 AM"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.50%20AM%20(1).jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.50 AM (1)"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.50%20AM%20(2).jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.50 AM (2)"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.50%20AM%20(3).jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.50 AM (3)"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.50%20AM%20(4).jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.50 AM (4)"></div>
+          <div class="slide"><img src="assets/images/2023/WhatsApp%20Image%202025-11-18%20at%2012.44.50%20AM.jpeg" alt="2023 - WhatsApp Image 2025-11-18 at 12.44.50 AM"></div>
+          <div class="controls overlay">
+            <button class="btn prev" data-target="carousel-2023">◀</button>
+            <button class="btn next" data-target="carousel-2023">▶</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel" data-year="2024">
+        <h2>2024</h2>
+        <div class="slides" id="carousel-2024">
+          <div class="slide active"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.27%20AM.jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.27 AM"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.28%20AM%20(1).jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.28 AM (1)"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.28%20AM%20(2).jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.28 AM (2)"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.28%20AM.jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.28 AM"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.29%20AM.jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.29 AM"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.30%20AM%20(1).jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.30 AM (1)"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.30%20AM%20(2).jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.30 AM (2)"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.30%20AM.jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.30 AM"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.31%20AM%20(1).jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.31 AM (1)"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.31%20AM%20(2).jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.31 AM (2)"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.31%20AM%20(3).jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.31 AM (3)"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.31%20AM%20(4).jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.31 AM (4)"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.31%20AM.jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.31 AM"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.32%20AM%20(1).jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.32 AM (1)"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.32%20AM.jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.32 AM"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.33%20AM%20(1).jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.33 AM (1)"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.33%20AM%20(2).jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.33 AM (2)"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.33%20AM%20(3).jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.33 AM (3)"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.33%20AM.jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.33 AM"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.34%20AM%20(1).jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.34 AM (1)"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.34%20AM%20(2).jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.34 AM (2)"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.34%20AM%20(3).jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.34 AM (3)"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.34%20AM%20(4).jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.34 AM (4)"></div>
+          <div class="slide"><img src="assets/images/2024/WhatsApp%20Image%202025-11-18%20at%2012.54.34%20AM.jpeg" alt="2024 - WhatsApp Image 2025-11-18 at 12.54.34 AM"></div>
+          <div class="controls overlay">
+            <button class="btn prev" data-target="carousel-2024">◀</button>
+            <button class="btn next" data-target="carousel-2024">▶</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel" data-year="2025">
+        <h2>2025</h2>
+        <div class="slides" id="carousel-2025">
+          <div class="slide active"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.01.54%20AM.jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.01.54 AM"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.01.55%20AM%20(1).jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.01.55 AM (1)"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.01.55%20AM.jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.01.55 AM"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.03%20AM.jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.03 AM"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.04%20AM%20(1).jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.04 AM (1)"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.04%20AM%20(2).jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.04 AM (2)"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.04%20AM.jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.04 AM"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.05%20AM%20(1).jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.05 AM (1)"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.05%20AM%20(2).jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.05 AM (2)"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.05%20AM%20(3).jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.05 AM (3)"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.05%20AM.jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.05 AM"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.06%20AM.jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.06 AM"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.07%20AM%20(1).jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.07 AM (1)"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.07%20AM.jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.07 AM"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.08%20AM.jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.08 AM"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.09%20AM%20(1).jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.09 AM (1)"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.09%20AM%20(2).jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.09 AM (2)"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.09%20AM.jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.09 AM"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.10%20AM%20(1).jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.10 AM (1)"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.10%20AM.jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.10 AM"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.11%20AM%20(1).jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.11 AM (1)"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.11%20AM.jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.11 AM"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.11%20AMsdsds.jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.11 AM (sdsds)"></div>
+          <div class="slide"><img src="assets/images/2025/WhatsApp%20Image%202025-11-18%20at%201.02.12%20AM.jpeg" alt="2025 - WhatsApp Image 2025-11-18 at 1.02.12 AM"></div>
+          <div class="controls overlay">
+            <button class="btn prev" data-target="carousel-2025">◀</button>
+            <button class="btn next" data-target="carousel-2025">▶</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: dedicatorias y más -->
+    <section id="dedicatorias" aria-labelledby="dedicatorias-title">
+      <h2 id="dedicatorias-title">Dedicatorias</h2>
+      <div class="dedications">
+        <div class="note"><!-- Escribe aquí una dedicatoria especial --></div>
+        <div class="note"><!-- Otra dedicatoria --></div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // Responsive carousel functionality with touch/swipe and keyboard support
+    document.querySelectorAll('.carousel').forEach(carousel => {
+      const target = carousel.querySelector('.slides');
+      const slides = Array.from(target.querySelectorAll('.slide'));
+      if (!slides.length) return;
+
+      let idx = 0;
+
+      function show(i){
+        slides.forEach((s, n) => s.classList.toggle('active', n === i));
+      }
+
+      function prev(){ idx = (idx - 1 + slides.length) % slides.length; show(idx); }
+      function next(){ idx = (idx + 1) % slides.length; show(idx); }
+
+      // Prev/Next buttons
+      const prevBtn = carousel.querySelector('.prev');
+      const nextBtn = carousel.querySelector('.next');
+      if (prevBtn) prevBtn.addEventListener('click', prev);
+      if (nextBtn) nextBtn.addEventListener('click', next);
+
+      // Keyboard navigation
+      carousel.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowLeft') prev();
+        if (e.key === 'ArrowRight') next();
+      });
+
+      // Touch handlers for swipe left/right
+      let startX = null;
+      const minSwipe = 30; // px
+      target.addEventListener('touchstart', (e) => { if (e.touches && e.touches.length) startX = e.touches[0].clientX; }, {passive: true});
+      target.addEventListener('touchend', (e) => {
+        if (startX == null) return;
+        const endX = (e.changedTouches && e.changedTouches[0] && e.changedTouches[0].clientX) || null;
+        if (endX === null) return;
+        const dx = endX - startX;
+        if (Math.abs(dx) > minSwipe) {
+          if (dx < 0) next(); else prev();
+        }
+        startX = null;
+      }, {passive: true});
+
+      // Click-to-go feature on slides (optional): next
+      target.addEventListener('click', (e) => { next(); });
+
+      // Make carousel focusable for keyboard navigation
+      carousel.setAttribute('tabindex', '0');
+      show(idx);
+    });
+  </script>
 </body>
 </html>
